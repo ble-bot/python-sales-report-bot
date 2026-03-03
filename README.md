@@ -1,74 +1,74 @@
-# Python Sales Report Bot 🤖📊
+# Bot de Reporte de Ventas en Python 🤖📊
 
-![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
-![Status](https://img.shields.io/badge/status-active-success)
+![Versión de Python](https://img.shields.io/badge/python-3.8%2B-blue)
+![Licencia](https://img.shields.io/badge/licencia-MIT-green)
+![Estado](https://img.shields.io/badge/estado-activo-success)
 
-An automated tool designed to process sales data from CSV files, generate comprehensive text reports and visual charts, and distribute them via email.
+Una herramienta automatizada diseñada para procesar datos de ventas desde archivos CSV, generar reportes de texto detallados, gráficas visuales y distribuirlos vía correo electrónico.
 
-## 🚀 Features
-- **Data Cleaning:** Automatically handles missing values and formats numeric columns.
-- **Metric Calculation:** Computes total revenue, units sold, and identifies top-performing products.
-- **Automated Reporting:** Generates a structured `.txt` report.
-- **Data Visualization:** Creates bar charts showing revenue distribution per product.
-- **Email Distribution:** Sends reports and charts directly to a configured email address using SMTP.
+## 🚀 Características
+- **Limpieza de Datos:** Maneja automáticamente valores faltantes y formatea columnas numéricas.
+- **Cálculo de Métricas:** Calcula ingresos totales, unidades vendidas e identifica los productos con mejor rendimiento.
+- **Reportes Automatizados:** Genera un reporte estructurado en formato `.txt`.
+- **Visualización de Datos:** Crea gráficos de barras que muestran la distribución de ingresos por producto.
+- **Distribución por Correo:** Envía reportes y gráficas directamente a una dirección configurada mediante SMTP.
 
-## 🛠 Tech Stack
+## 🛠 Tecnologías Utilizadas
 - **Python 3.x**
-- **Pandas:** Data manipulation and analysis.
-- **Matplotlib:** Static chart generation.
-- **Python-dotenv:** Environment variable management.
-- **Smtplib:** Email delivery service.
+- **Pandas:** Manipulación y análisis de datos.
+- **Matplotlib:** Generación de gráficas estáticas.
+- **Python-dotenv:** Gestión de variables de entorno.
+- **Smtplib:** Servicio de envío de correos electrónicos.
 
-## 📋 Project Structure
+## 📋 Estructura del Proyecto
 ```text
 python-sales-report-bot/
-├── data_processor.py    # Data loading and transformation logic
-├── email_service.py     # SMTP email configuration and sending
-├── report_generator.py  # Report and chart creation
-├── main.py              # Application entry point
-├── sample_data.csv      # Example dataset
-├── .env.example         # Template for environment variables
-└── requirements.txt     # Project dependencies
+├── data_processor.py    # Lógica de carga y transformación de datos
+├── email_service.py     # Configuración y envío de correos SMTP
+├── report_generator.py  # Creación de reportes y gráficas
+├── main.py              # Punto de entrada de la aplicación
+├── sample_data.csv      # Conjunto de datos de ejemplo
+├── .env.example         # Plantilla para variables de entorno
+└── requirements.txt     # Dependencias del proyecto
 ```
 
-## ⚙️ Installation
+## ⚙️ Instalación
 
-1. **Clone the repository:**
+1. **Clonar el repositorio:**
    ```bash
    git clone https://github.com/ble-bot/python-sales-report-bot.git
    cd python-sales-report-bot
    ```
 
-2. **Create and activate a virtual environment (optional but recommended):**
+2. **Crear y activar un entorno virtual (opcional pero recomendado):**
    ```bash
    python -m venv venv
    source venv/bin/activate  # On Windows: venv\Scripts\activate
    ```
 
-3. **Install dependencies:**
+3. **Instalar dependencias:**
    ```bash
    pip install -r requirements.txt
    ```
 
-4. **Configure Environment Variables:**
-   Create a `.env` file in the root directory based on `.env.example`:
+4. **Configurar Variables de Entorno:**
+   Crea un archivo `.env` en el directorio raíz basado en `.env.example`:
    ```env
-   EMAIL_ADDRESS=your_email@gmail.com
-   EMAIL_PASSWORD=your_app_password
+   EMAIL_ADDRESS=tu_correo@gmail.com
+   EMAIL_PASSWORD=tu_contraseña_de_aplicacion
    ```
 
-## 📖 Usage
-Run the main script to process the default `sample_data.csv`:
+## 📖 Uso
+Ejecuta el script principal para procesar el archivo `sample_data.csv` por defecto:
 ```bash
 python main.py
 ```
 
-## 🔮 Future Improvements
-- [ ] Support for multiple input formats (Excel, JSON).
-- [ ] Integration with cloud storage (S3, Google Drive).
-- [ ] Scheduled execution via Cron or Task Scheduler.
-- [ ] PDF report generation.
+## 🔮 Mejoras Futuras
+- [ ] Soporte para múltiples formatos de entrada (Excel, JSON).
+- [ ] Integración con almacenamiento en la nube (S3, Google Drive).
+- [ ] Ejecución programada mediante Cron o Programador de Tareas.
+- [ ] Generación de reportes en PDF.
 
-## 📄 License
-This project is licensed under the MIT License.
+## 📄 Licencia
+Este proyecto está bajo la Licencia MIT.
