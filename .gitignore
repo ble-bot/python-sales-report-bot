@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Environments
+venv/
+env/
+.env
+
+# Generated Files
+sales_report.txt
+sales_chart.png
+
+# IDEs
+.idea/
+.vscode/
